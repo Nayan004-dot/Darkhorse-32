@@ -264,4 +264,12 @@ The report intentionally separates synthesis/resource evidence from physical pro
 
 ## License
 
-No license is specified in this repository yet. Add a license before inviting external reuse or contributions, and verify the licensing of any third-party code or assets included in the project.
+## License
+
+Darkhorse-32 is an open-source project licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Nayan Tiwari.
+
+You are free to use, modify, and distribute this software in accordance with the terms of the MIT License.## License
+
+
